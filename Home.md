@@ -11,3 +11,5 @@ allows you to make thumbnails (caps, previews) of video files. Supports of pract
 * [x] Substitute black frames
 
 ![https://i.postimg.cc/43hVBGP5/DT-Video-Thumbnailer.png](https://i.postimg.cc/43hVBGP5/DT-Video-Thumbnailer.png)
+
+![https://i.postimg.cc/Kz1Gnc5G/ure-Wiz796.png](https://i.postimg.cc/Kz1Gnc5G/ure-Wiz796.png)
