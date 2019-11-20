@@ -9,6 +9,8 @@
 * [x] Stamp time in shots
 * [x] Video information stamp
 * [x] Substitute black frames
+* [x] Import and export options presets
+
 
 `Download:`
 [https://github.com/jamesheck2019/DT-Video-Thumbnailer/releases](https://github.com/jamesheck2019/DT-Video-Thumbnailer/releases)
