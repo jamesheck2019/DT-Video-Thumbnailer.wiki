@@ -15,6 +15,7 @@
 * [x] Tasks history
 * [x] Generating multiple thumbnails of media files
 
+<br>
 
 `Download:`
 [https://github.com/jamesheck2019/DT-Video-Thumbnailer/releases](https://github.com/jamesheck2019/DT-Video-Thumbnailer/releases)
@@ -25,3 +26,5 @@
 ![https://i.postimg.cc/Kz1Gnc5G/ure-Wiz796.png](https://i.postimg.cc/Kz1Gnc5G/ure-Wiz796.png)
 
 ![history](https://i.postimg.cc/fbh3kWXH/DT-Video-Thumbnailer-Y7y-MTI5i-Lk.png)
+
+![multi](https://i.postimg.cc/Xv8SM3bG/DT-Video-Thumbnailer-VDEVae-Rjh-D.png)
