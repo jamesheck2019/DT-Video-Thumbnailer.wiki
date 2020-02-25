@@ -13,6 +13,7 @@
 * [x] Portable, no installation would require, just download the .exe File & Run
 * [x] No Limitation, You can run as many instances as you want. And you would be able to run this app on multiple machines/servers, no license would require
 * [x] Tasks history
+* [x] Generating multiple thumbnails of media files
 
 
 `Download:`
